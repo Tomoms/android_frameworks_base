@@ -386,8 +386,7 @@ object KeyguardRootViewBinder {
                     with(movement) {
                         when (child.id) {
                             burnInLayerId, aodPromotedNotificationId,
-                            aodNotificationIconContainerId, sliceViewId,
-                            weatherAreaId -> {
+                            aodNotificationIconContainerId, sliceViewId -> {
                                 child.translationY = translationY.toFloat()
                                 child.translationX = translationX.toFloat()
                             }
